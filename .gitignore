@@ -3,4 +3,6 @@ esphome/secrets.yaml
 esphome/.esphome/
 esphome/.check/
 .build/
+cad/parts/*/out/
+cad/parts/*/generated/
 __pycache__/
